@@ -1,0 +1,16 @@
+name: mimikflow
+package: mcp-remote
+source: npm
+description: "Work hot sales leads (buying signals, post engagers, profile visitors), follow up on LinkedIn, email and WhatsApp. Uses mcp-remote to reach the hosted MimikFlow service; account and OAuth needed."
+category: productivity
+tags: [sales, leads, prospecting, crm, linkedin, email, whatsapp, remote, oauth]
+author: MimikFlow
+verified: false
+config:
+  command: npx
+  args: ["-y", "mcp-remote", "https://mimikflow.com/api/mcp"]
+  env: {}
+links:
+  repo: "https://github.com/mohamedalani/mimikflow-mcp"
+  docs: "https://mimikflow.com/features/mcp"
+  homepage: "https://mimikflow.com"
