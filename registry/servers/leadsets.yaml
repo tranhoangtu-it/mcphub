@@ -1,0 +1,16 @@
+name: leadsets
+package: mcp-remote
+source: npm
+description: "B2B people and company search, enrichment and work email verification for AI agents. Connects to the hosted Leadsets remote MCP server through mcp-remote; Leadsets API key required."
+category: productivity
+tags: [sales, marketing, leads, b2b-data, enrichment, email-verification, remote]
+author: Leadsets
+verified: false
+config:
+  command: npx
+  args: ["-y", "mcp-remote", "https://mcp.leadsets.ai"]
+  env: {}
+links:
+  repo: "https://github.com/leadsets/leadsets-mcp"
+  docs: "https://www.leadsets.ai/mcp"
+  homepage: "https://www.leadsets.ai"
