@@ -1,0 +1,16 @@
+name: linkedcamp
+package: mcp-remote
+source: npm
+description: "LinkedIn and email outreach: campaigns, sequences, leads, inbox and analytics. Connects to the hosted LinkedCamp MCP server through mcp-remote; paid LinkedCamp plan and OAuth required."
+category: productivity
+tags: [sales, marketing, linkedin, email, outreach, leads, remote, oauth]
+author: LinkedCamp
+verified: false
+config:
+  command: npx
+  args: ["-y", "mcp-remote", "https://mcp.linkedcamp.com/mcp"]
+  env: {}
+links:
+  repo: "https://github.com/LinkedCamp/linkedcamp-mcp"
+  docs: "https://docs.linkedcamp.com/mcp/overview"
+  homepage: "https://www.linkedcamp.com"
