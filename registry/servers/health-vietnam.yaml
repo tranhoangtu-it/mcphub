@@ -1,0 +1,16 @@
+name: health-vietnam
+package: mcp-remote
+source: npm
+description: "Zero-auth Remote Health MCP server offering 6 read-only clinical tools across 41 medical/nutrition calculators and an 8-language health knowledge graph."
+category: ai
+tags: [healthcare, medical, nutrition, clinical-calculators, knowledge-graph, remote, no-auth]
+author: healthvietnam
+verified: false
+config:
+  command: npx
+  args: ["-y", "mcp-remote", "https://healthvietnam.com/mcp"]
+  env: {}
+links:
+  repo: "https://github.com/healthvietnam/healthvietnam.com"
+  docs: "https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp"
+  homepage: "https://healthvietnam.com/en/ai-agent"
