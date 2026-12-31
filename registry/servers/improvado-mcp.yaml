@@ -1,0 +1,16 @@
+name: improvado-mcp
+package: mcp-remote
+source: npm
+description: "Query and compare marketing performance from connected ad, web analytics and CRM sources. Requires an Improvado account and OAuth."
+category: analytics
+tags: [marketing, analytics, remote, oauth]
+author: Improvado
+verified: false
+config:
+  command: npx
+  args: ["-y", "mcp-remote", "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"]
+  env: {}
+links:
+  repo: "https://github.com/tekliner/improvado-mcp"
+  docs: "https://improvado.io/docs-section-topic/improvado-mcp"
+  homepage: "https://improvado.io"
